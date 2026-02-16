@@ -53,7 +53,7 @@ export default function Main({ scrollToSection }) {
       image: 'https://images.unsplash.com/photo-1583121182724-6f84970c0e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjcmVhdGl2ZSUyMHBvcnRmb2xpb3xlbnwxfHx8fDE3NjMxNDMyNDF8MA&ixlib=rb-4.1.0&q=80&w=1080',
       tags: ['React', 'Framer Motion', 'Tailwind'],
       link: '#',
-      github: '#'
+      github: 'https://github.com/narendra605/narendra-portfolio'
     },
     {
       id: 5,
