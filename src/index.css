@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap');
+
+:root {
+  /* Core palette */
+  --bg-root: #050507;
+  --bg-elevated: #0d0d12;
+  --bg-surface: #14141c;
+  --bg-card: rgba(20, 20, 28, 0.7);
+  --bg-card-hover: rgba(26, 26, 36, 0.9);
+
+  /* Accent - electric cyan */
+  --accent: #22d3ee;
+  --accent-dim: #06b6d4;
+  --accent-muted: rgba(34, 211, 238, 0.15);
+  --accent-border: rgba(34, 211, 238, 0.25);
+  --accent-glow: rgba(34, 211, 238, 0.35);
+
+  /* Text */
+  --text-primary: #f4f4f5;
+  --text-secondary: #a1a1aa;
+  --text-muted: #71717a;
+
+  /* Borders & effects */
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-accent: rgba(34, 211, 238, 0.2);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 40px rgba(34, 211, 238, 0.12);
+
+  /* Typography */
+  --font-heading: 'Syne', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+
+  /* Spacing & radius */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  color: var(--text-primary);
+  background-color: var(--bg-root);
+  overflow-x: hidden;
+}
+
+code {
+  font-family: 'Outfit', monospace;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+::selection {
+  background-color: var(--accent-dim);
+  color: var(--bg-root);
+}
+
+::-moz-selection {
+  background-color: var(--accent-dim);
+  color: var(--bg-root);
+}
